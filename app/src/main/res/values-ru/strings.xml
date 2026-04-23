@@ -1,0 +1,39 @@
+<resources>
+    <string name="app_name">Курсовая погода</string>
+    <string name="screen_title">Погодная панель городов</string>
+    <string name="screen_subtitle">Прогноз для выбранного списка городов. Потяните экран вниз или нажмите кнопку обновления.</string>
+    <string name="refresh_button_text">Обновить</string>
+    <string name="refresh_button_description">Обновить погодные данные для всех выбранных городов</string>
+    <string name="empty_default_message">Карточки прогноза пока не загружены.</string>
+    <string name="empty_configuration_message">Добавьте `apiNinjasKey=ВАШ_КЛЮЧ` в local.properties, чтобы включить поиск координат.</string>
+    <string name="footer_data_sources">Прогноз: Open-Meteo. Координаты: Api-Ninjas.</string>
+    <string name="footer_setup_hint">Ключ Api-Ninjas не задан. Добавьте `apiNinjasKey` в local.properties и обновите экран.</string>
+    <string name="status_all_good">Загружено городов: %1$d из %2$d</string>
+    <string name="status_partial">Загружено городов: %1$d из %2$d</string>
+    <string name="status_card_ready">Прогноз готов</string>
+    <string name="status_missing_key">Нет ключа Api-Ninjas</string>
+    <string name="status_city_not_found">Город не найден</string>
+    <string name="status_network_error">Ошибка сети</string>
+    <string name="status_server_error">Ошибка сервиса</string>
+    <string name="placeholder_temperature">--°</string>
+    <string name="placeholder_high_low">Макс --° / мин --°</string>
+    <string name="temperature_value">%1$.0f°</string>
+    <string name="feels_like_value">Ощущается как %1$s</string>
+    <string name="high_low_value">Макс %1$s / мин %2$s</string>
+    <string name="speed_kmh">%1$.0f км/ч</string>
+    <string name="wind_value">Ветер %1$s</string>
+    <string name="wind_unavailable">Данные о ветре недоступны</string>
+    <string name="outlook_prefix">Дальше: </string>
+    <string name="outlook_item">%1$s %2$.0f/%3$.0f°</string>
+    <string name="outlook_separator">, </string>
+    <string name="outlook_unavailable">Краткий прогноз недоступен</string>
+    <string name="coordinates_value">Координаты %1$s, %2$s</string>
+    <string name="coordinates_unavailable">Координаты недоступны</string>
+    <string name="coordinate_number">%1$.2f</string>
+    <string name="artwork_clear">Символ ясной погоды</string>
+    <string name="artwork_cloudy">Символ облачной погоды</string>
+    <string name="artwork_fog">Символ тумана</string>
+    <string name="artwork_rain">Символ дождя</string>
+    <string name="artwork_snow">Символ снега</string>
+    <string name="artwork_storm">Символ грозы</string>
+</resources>

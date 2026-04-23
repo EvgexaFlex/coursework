@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="@dimen/spacing_md"
+    app:cardBackgroundColor="@color/surface_container_high"
+    app:cardCornerRadius="@dimen/card_corner_radius"
+    app:cardElevation="@dimen/card_elevation">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="@dimen/panel_padding">
+
+        <ImageView
+            android:id="@+id/weatherIconImageView"
+            android:layout_width="@dimen/weather_icon_size"
+            android:layout_height="@dimen/weather_icon_size"
+            android:importantForAccessibility="yes"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:srcCompat="@drawable/ic_weather_clear" />
+
+        <TextView
+            android:id="@+id/cityNameTextView"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/spacing_md"
+            android:textColor="@color/on_surface"
+            android:textSize="@dimen/text_card_title"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toStartOf="@id/countryCodeTextView"
+            app:layout_constraintStart_toEndOf="@id/weatherIconImageView"
+            app:layout_constraintTop_toTopOf="@id/weatherIconImageView"
+            tools:text="Samara" />
+
+        <TextView
+            android:id="@+id/countryCodeTextView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_country_chip"
+            android:paddingStart="@dimen/spacing_sm"
+            android:paddingTop="@dimen/spacing_xs"
+            android:paddingEnd="@dimen/spacing_sm"
+            android:paddingBottom="@dimen/spacing_xs"
+            android:textColor="@color/on_surface"
+            android:textSize="@dimen/text_label"
+            app:layout_constraintBaseline_toBaselineOf="@id/cityNameTextView"
+            app:layout_constraintEnd_toEndOf="parent"
+            tools:text="RU" />
+
+        <TextView
+            android:id="@+id/temperatureTextView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_sm"
+            android:textColor="@color/on_surface"
+            android:textSize="@dimen/text_temperature"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="@id/cityNameTextView"
+            app:layout_constraintTop_toBottomOf="@id/cityNameTextView"
+            tools:text="+18°" />
+
+        <TextView
+            android:id="@+id/statusBadgeTextView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/spacing_md"
+            android:background="@drawable/bg_card_status"
+            android:paddingStart="@dimen/spacing_sm"
+            android:paddingTop="@dimen/spacing_xs"
+            android:paddingEnd="@dimen/spacing_sm"
+            android:paddingBottom="@dimen/spacing_xs"
+            android:textColor="@color/accent_deep"
+            android:textSize="@dimen/text_caption"
+            app:layout_constraintBaseline_toBaselineOf="@id/temperatureTextView"
+            app:layout_constraintStart_toEndOf="@id/temperatureTextView"
+            tools:text="Forecast ready" />
+
+        <TextView
+            android:id="@+id/feelsLikeTextView"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_md"
+            android:textColor="@color/on_surface_variant"
+            android:textSize="@dimen/text_body"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="@id/cityNameTextView"
+            app:layout_constraintTop_toBottomOf="@id/temperatureTextView"
+            tools:text="Feels like +16°" />
+
+        <TextView
+            android:id="@+id/highLowTextView"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_sm"
+            android:textColor="@color/on_surface_variant"
+            android:textSize="@dimen/text_body"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="@id/cityNameTextView"
+            app:layout_constraintTop_toBottomOf="@id/feelsLikeTextView"
+            tools:text="High +20° / low +12°" />
+
+        <TextView
+            android:id="@+id/windTextView"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_sm"
+            android:textColor="@color/on_surface_variant"
+            android:textSize="@dimen/text_body"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="@id/cityNameTextView"
+            app:layout_constraintTop_toBottomOf="@id/highLowTextView"
+            tools:text="Wind 14 km/h" />
+
+        <TextView
+            android:id="@+id/outlookTextView"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_sm"
+            android:textColor="@color/on_surface"
+            android:textSize="@dimen/text_body"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="@id/cityNameTextView"
+            app:layout_constraintTop_toBottomOf="@id/windTextView"
+            tools:text="Next: 24 Apr 18/10, 25 Apr 20/12" />
+
+        <TextView
+            android:id="@+id/coordinatesTextView"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_sm"
+            android:textColor="@color/on_surface_variant"
+            android:textSize="@dimen/text_caption"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="@id/cityNameTextView"
+            app:layout_constraintTop_toBottomOf="@id/outlookTextView"
+            tools:text="Coordinates 53.20, 50.15" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</com.google.android.material.card.MaterialCardView>

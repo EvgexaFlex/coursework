@@ -1,3 +1,39 @@
 <resources>
-    <string name="app_name">coursework</string>
+    <string name="app_name">Weather Coursework</string>
+    <string name="screen_title">City weather board</string>
+    <string name="screen_subtitle">Forecast for the tracked list of cities. Pull down or tap refresh to reload the cards.</string>
+    <string name="refresh_button_text">Refresh</string>
+    <string name="refresh_button_description">Refresh weather data for all tracked cities</string>
+    <string name="empty_default_message">No weather cards yet.</string>
+    <string name="empty_configuration_message">Add `apiNinjasKey=YOUR_KEY` to local.properties to enable geocoding.</string>
+    <string name="footer_data_sources">Forecast: Open-Meteo. Coordinates: Api-Ninjas.</string>
+    <string name="footer_setup_hint">Api-Ninjas key is missing. Add `apiNinjasKey` in local.properties, then refresh.</string>
+    <string name="status_all_good">%1$d of %2$d cities are loaded</string>
+    <string name="status_partial">%1$d of %2$d cities are loaded</string>
+    <string name="status_card_ready">Forecast ready</string>
+    <string name="status_missing_key">Missing Api-Ninjas key</string>
+    <string name="status_city_not_found">City was not found</string>
+    <string name="status_network_error">Network issue</string>
+    <string name="status_server_error">Remote service error</string>
+    <string name="placeholder_temperature">--°</string>
+    <string name="placeholder_high_low">High --° / low --°</string>
+    <string name="temperature_value">%1$.0f°</string>
+    <string name="feels_like_value">Feels like %1$s</string>
+    <string name="high_low_value">High %1$s / low %2$s</string>
+    <string name="speed_kmh">%1$.0f km/h</string>
+    <string name="wind_value">Wind %1$s</string>
+    <string name="wind_unavailable">Wind data is unavailable</string>
+    <string name="outlook_prefix">Next: </string>
+    <string name="outlook_item">%1$s %2$.0f/%3$.0f°</string>
+    <string name="outlook_separator">, </string>
+    <string name="outlook_unavailable">Outlook is unavailable</string>
+    <string name="coordinates_value">Coordinates %1$s, %2$s</string>
+    <string name="coordinates_unavailable">Coordinates are unavailable</string>
+    <string name="coordinate_number">%1$.2f</string>
+    <string name="artwork_clear">Clear weather symbol</string>
+    <string name="artwork_cloudy">Cloudy weather symbol</string>
+    <string name="artwork_fog">Fog weather symbol</string>
+    <string name="artwork_rain">Rain weather symbol</string>
+    <string name="artwork_snow">Snow weather symbol</string>
+    <string name="artwork_storm">Thunderstorm weather symbol</string>
 </resources>
